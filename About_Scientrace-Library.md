@@ -1,0 +1,1 @@
+This is the core library of Scientrace, where all 3D vector calculations and the exportation of data occurs. Scientrace XML is merely a user-interface for this library.
