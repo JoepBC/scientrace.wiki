@@ -1,0 +1,27 @@
+The ScientraceConfig element is the [http://en.wikipedia.org/wiki/Root_element Root Element] of the [[Scientrace Configuration XML|SCX]] File.
+
+{| class="wikitable sortable"
+
+! Attribute !! Value !! Description !! Mandatory 
+|-
+| ConfigID || {[[SCX-Type:String]]} || A description for the current config file and it's project-specific values. If not given Scientrace will use ConfigID = “unknown” as a default. || no
+|-
+| TimeStamp || {[[SCX-Type:String]]} || A user defined timestamp which is specific for the time at which the config file is created/rendered. If not given a ISO 8601 (or as C# calls it: “SortableDateTimePattern”) representation will be rendered by Scientrace at runtime, preceeded by “r_” (e.g. “r_2011-10-13T12:10:34'). || no
+|}
+
+{| class="wikitable sortable"
+! Element !! Value !! Description !! Mandatory
+|-
+| PreProcess || [[SCX-Element:PreProcess]] || Functions as a set of “constants” defined throughout the entire file. || no
+|-
+| Output || [[SCX-Element:Output]] || Output settings. What should Scientrace export? || yes
+|-
+| ObjectEnvironment || [[SCX-Element:ObjectEnvironment]] || The “3d-space” in which all objects are defined. || yes
+|}
+
+== Example ==
+<pre>
+<ScientraceConfig PolarisationSupport="no" ConfigID="Orthogonal%3%0.30%1E-6%25" ConfigDescription="@ORIENTATION_TAG@%@ROUGHNESS_DEVIATION_ANGLE@%@ABSORPTION_FRACTION@%@GRID_FINGER_TOP_DISPLACEMENT@%@PARALLEL_INCIDENT_ANGLE@" PolarisationSupport="no">
+--all code here--
+</ScientraceConfig>
+</pre>
