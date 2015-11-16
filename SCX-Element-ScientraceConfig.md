@@ -4,6 +4,7 @@ The ScientraceConfig element is the [Root Element](http://en.wikipedia.org/wiki/
 |-----------|------------------|-------------|-----------|
 | ConfigID | {[[SCX-Type String]]} | A description for the current config file and it's project-specific values. If not given Scientrace will use ConfigID = “unknown” as a default. | no
 | TimeStamp | {[[SCX-Type String]]} | A user defined timestamp which is specific for the time at which the config file is created/rendered. If not given a ISO 8601 (or as C# calls it: “SortableDateTimePattern”) representation will be rendered by Scientrace at runtime, preceeded by “r_” (e.g. “r_2011-10-13T12:10:34'). | no
+| PolarisationSupport | {[[SCX-Type Boolean]]} | A first order approach to simulate polarisation. Please study [[Scientrace Polarisation Support]] for more details. | def=true
 
 
 | Attribute | Value&nbsp;Class | Description | Mandatory |
