@@ -1,4 +1,7 @@
-# Scientrace - the programmable scientific 3d ray tracer
+# Scientrace
+_**the programmable scientific 3d ray tracer**_
+
+![Scientrace 3D export of a solar cell with grid fingers](http://joepbc.github.io/scientrace/images/scientrace_3d_export_gridfingers.png)
 
 ## Scientrace XML
 * [[About|About_Scientrace-XML]]
@@ -13,4 +16,4 @@
 * [[About|About_Scientrace-Library]]
 
 ## Generic
-* Scientrace Development
+* [[Scientrace Development]]
