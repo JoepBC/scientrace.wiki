@@ -1,0 +1,1 @@
+Scientrace XML is the XML Interpreter for the Scientrace Library. What started off as a quick user-interface has slowly developed to a mature application that allows the usage of Scientrace using only a markup language instead of a more complex and less readable conventional programming language.
