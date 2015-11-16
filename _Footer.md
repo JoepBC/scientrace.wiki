@@ -1,1 +1,1 @@
-_**Scientrace** has been designed and created by **Joep Bos-Coenraad** at the **Applied Materials Science** department of the **Radboud University**_
+_**Scientrace** has been designed and created by **Joep Bos-Coenraad** at the **[Applied Materials Science](http://www.ru.nl/ams/)** department of the **[Radboud University](http://www.ru.nl/)**_
