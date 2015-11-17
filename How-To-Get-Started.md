@@ -35,7 +35,7 @@ Copy the contents (including all subdirs) of `/usr/lib/scientrace/example_simula
 ~~~
 ~$ mkdir ~/Documents/scientrace/
 ~$ mkdir ~/Documents/scientrace/examples/
-~$ cd `~/Documents/scientrace/examples/
+~$ cd ~/Documents/scientrace/examples/
 ~/Documents/scientrace/examples$ cp -a /usr/lib/scientrace/example_simulations/* .
 ~/Documents/scientrace/examples$ less EXAMPLES_README.txt 
 ~~~
