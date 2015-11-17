@@ -78,3 +78,9 @@ The [truncated icosahedron](https://github.com/JoepBC/scientrace/blob/master/exa
 But I'd suggest to start with the easiest polyhedron structure: the ordinairy [Cube](https://github.com/JoepBC/scientrace/blob/master/example_simulations/polyhedrons/cube.scx).
 
 ![Cube](https://raw.githubusercontent.com/JoepBC/scientrace/master/example_simulations/polyhedrons/3dview_cube.png)
+
+## What does this have to do with ray tracing?
+
+Well, actually not much yet. But Rome wasn't built in a day either. These examples demonstrate how shapes can be constructed. I will add a tutorial with an example using a light source and the output of the optical simulations soon. 
+
+Can't wait? Check out the examples `polarizing_plates` (which demonstrates how polarisation can influence an optical system) and `grid_finger_reflections` in the examples dir. Parse the `.bex` files using `scientrace-batchexploder` and the `.scx` files using `scientrace-xml`. Note that whenever there's a `.bex` file present, this will probably use the `.scx` file as a template, to create a series of new `.scx` files to be parsed by `scientrace-xml` one by one, or all at once using `scientrace-xml-all` (which will parse and simulate all `.scx` files in the current dir).
