@@ -1,3 +1,3 @@
-The set of Object3D subclasses currently available in Scientrace allows for the construction of many setups. Nevertheless, important shapes might still not exist (yet).
+The set of [[Object3D]] subclasses currently available in Scientrace allows for the construction of many setups. Nevertheless, important shapes might still not exist (yet).
 
 In order to use a new kind of object, both [[scientrace-lib|About_Scientrace Library]] and [[scientrace-xml|About_Scientrace-XML]] must be extended with these new objects in order to simulate their behavior and access them using Scientrace XML.
