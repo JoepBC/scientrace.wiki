@@ -1,0 +1,62 @@
+Light sources are always created as a LightSource element with a given Class, which describes how the beams within the LightSource element are defined.
+
+## Examples
+### Generic attributes:
+```
+    <LightSource RayCount="100" MaxInteractions="40" MinIntensity="0.01" Distance="0.15">
+        <Spectrum Class="range" From="350" To="1800" ModuloMultiplier="313" />
+    <LightSource />
+```
+_**NOTE** the attributes above can be added any to the class definitions below. A light source always needs a class._
+##### Help on the parameters
+* **RayCount:** An {[[Integer|SCX-Type Integer]]} value. The amount of rays that are emitted from the light source
+* **MaxInteractions:** An {[[Integer|SCX-Type Integer]]} value. Stop simulating this ray after this amount of interactions at surfaces. The lower this number, the faster the simulation, but the less accurate the outcome.
+* **MinIntensity:** A {[[Float|SCX-Type Float]]} fraction (`0 <= x <= 1`). This is another method to increase simulation speeds. In relation to the original 
+* **Spectrum:** A [[Spectrum|SCX Element Spectrum]] element (find more details on this on the Spectrum page).
+
+### Class: `RandomCircle`:
+```
+	<LightSource Class="RandomCircle" Radius="10" RandomSeed="1">
+		<Location xyz="0;0.1;0" />	
+		<Normal xyz="0;-1;0" />
+		<Direction xyz="0;-1;0" />
+	</LightSource>	
+```
+##### Help on the parameters
+* **Diameter** or **Radius** (choose one)**:** A {[[Float|SCX-Type Float]]}. The spiral is constructed within a circle with this radius/diameter.
+* **RandomSeed:** An {[[Integer:SCX-Type Integer]]
+* **Location:** A {[[Vector|SCX-Struct Vector]]}. The corner of the rectangle.
+* **Normal:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The normal of the plane within which the circle is created.
+* **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the rectangle.
+
+### Class: `RandomRectangle`:
+```
+<LightSource Class="RandomRectangle" RandomSeed="1">
+		<Location xyz="0;0;0" />
+		<Width xyz="1;0;0" />
+		<Height xyz="0;1;0" />
+		<Direction x="0" y="0" z="-1" />
+	</LightSource>
+```
+##### Help on the parameters
+* **RandomSeed:** An {[[Integer:SCX-Type Integer]]
+* **Location:** A {[[Vector|SCX-Struct Vector]]}. The corner of the rectangle.
+* **Width:** A {[[Vector|SCX-Struct Vector]]}. The Width vector of the rectangle.
+* **Height:** A {[[Vector|SCX-Struct Vector]]}. The Height vector of the rectangle.
+* **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the rectangle.
+
+### Class: `Spiral`:
+The Spiral light source might sound a bit strange, but think of it, an Archimedean spiral is one of the best way to equally non-randomly distribute point in a circle. When the number of loops (attribute `Loops`) is not supplied manually, a custom method is used to calculate a number of loops that should cause a distance in between the loops that makes the distance in between points on a single track on average equal to the distance of point on neighbouring tracks.
+```
+<LightSource Class="Spiral" Loops="3" Diameter="1.5E-2">	
+		<Location xyz="0;0;0" />
+		<SpiralAxis xyz="0;0;-1" />
+		<Direction x="0" y="0" z="-1" />
+</LightSource>
+```
+##### Help on the parameters
+* **Loops:**: A {[[Float|SCX-Type Float]]}. The number of loops/tracks within the spiral, starting at the center onto the last ray on the spiral.
+* **Diameter** or **Radius** (choose one)**:** A {[[Float|SCX-Type Float]]}. The spiral is constructed within a circle with this radius/diameter.
+* **SpiralAxis:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The normal to the plane in which the spiral is created.
+* **Location:** A {[[Vector|SCX-Struct Vector]]}. The center of the spiral.
+* **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the spiral. This is not necessarily equal to the SpiralAxis.
