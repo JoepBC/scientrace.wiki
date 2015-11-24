@@ -1,3 +1,20 @@
+TraceModifiers are THE CRUCIAL element that allows for managing the divergence of light sources. It can modify the direction of a ray, or simply duplicate it to an entire set of modified traces with modified orientations along a given distribution.
+
+`TraceModifiers` may even be combined, by simply adding two or even more `TraceModifier` elements to a `LightSource` element, although in most cases this is probably not very useful.
+
+Two terms that might need some explanation here are DistributionPattern and SpatialDistribution, which together define the actual distribution of modified traces.
+
+To describe this, it helps to look at a trace as a line with a starting location and a direction. When modifying this trace, the location remains the same, but the direction is modified according to the description.
+
+### SpatialDistribution and DistributionPattern
+Imagine the direction vector mentioned earlier. Imagine this vector directing towards the normal of a flat surface. Now say we want to modify this trace to have a max angle of 30 degrees. Using a pair of compasses, we can draw a line on the flat surface at 30 degrees of the original trace. If we want the modified traces to occur with a equal chance on any location on this surface, we could use the `RandomUniformDensityCircle` as `DistributionPattern` and `UniformProjections` as a `SpatialDistribution`.
+
+In many cases though, we do not want to base the modifications on projections on a flat surface, but we want to distribute modifications based on angles. Now, instead of imagining the direction vector to point to a flat surface, imagine this vector to start at the center of a sphere. Again, using a pair of compasses, we are able to draw a circle on the sphere at an angle of 30 degrees. In order to obtain a uniform distribution of spots on the circle up to the given angle, we could use the `RandomUniformDensityCircle` as `DistributionPattern` and `UniformAngles` as a `SpatialDistribution`.
+
+For the `DistributionPatterns` that contain the word `Ring`, the `SpatialDistribution` is irrelevant. For all others, particularly at larger angles, the given distributions differ.
+
+Images to better understand the different `DistributionPatterns` and `SpatialDistribution` will be added later. //TODO
+
 # Example
 ```
 <TraceModifier DistributionPattern="RandomRing" 
