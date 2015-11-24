@@ -39,7 +39,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 	</LightSource>
 ```
 ##### Help on the parameters
-* **RandomSeed:** An {[[Integer:SCX-Type Integer]]
+* **RandomSeed:** An {[[Integer|SCX-Type Integer]]} value to use the same 'random' values on repeating the simulations with this seed. 
 * **Location:** A {[[Vector|SCX-Struct Vector]]}. The corner of the rectangle.
 * **Width:** A {[[Vector|SCX-Struct Vector]]}. The Width vector of the rectangle.
 * **Height:** A {[[Vector|SCX-Struct Vector]]}. The Height vector of the rectangle.
