@@ -29,3 +29,11 @@ Below are the values for the different output elements and their default values.
 * **PhotonCloud:** A {[[Boolean|SCX-Type Boolean]]}, whether or not to make the spots semi-transparent, which may produce a "foggy like" image. The inner 25% (in terms of radius) of the spots will still be exported "solid". This helps the interpretation and reading the tooltips on the SVG with the right spot.
 
 ##### Table with all types mentioned above
+| Type Name | Description |
+|-----------|-------------|
+| HTML      | Data on the efficiency of a system can is exported to HTML tables |
+| CSV       | Data on the efficiency of a system can be exported to Comma Separated Value (CSV) files |
+| CustomTraces | The rays emitted by a light source can also be exported as a `custom` Class [[LightSource|SCX-Element LightSource]]. This does not only allow exact reproduction of the experiment, it might also allow to distill small amounts of beams from the total, in order to better examine their behaviour in e.g. the X3D export. |
+| PreProcessed | After the SCX file is PreProcessed, all @VARIABLES@ have been replaced by their actual values. This `PreProcessed` XML can be exported for troubleshooting or other purposes. |
+| Wavelengths | At this setting, the SVG or Photon Distribution Plot (PDP) assigns a colour to each spot based on the wavelength of the ray. Infrared values are drawn as grey-values. Consult the Wavelength Legend for reference. |
+| Angles    | At this setting, the SVG or Photon Distribution Plot (PDP) assigns a colour to each spot based on the angle of incidence of the ray. The darker the colour, the smaller the angle with the surface normal. Consult the ColourWheel for reference. |
