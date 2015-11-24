@@ -14,7 +14,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 * **MinIntensity:** A {[[Float|SCX-Type Float]]} fraction (`0 <= x <= 1`). This is another method to increase simulation speeds. In relation to the original 
 * **Spectrum:** A [[Spectrum|SCX Element Spectrum]] element (find more details on this on the Spectrum page).
 
-### Class: `RandomCircle`:
+### Class: `RandomCircle`
 ```
 	<LightSource Class="RandomCircle" Radius="10" RandomSeed="1">
 		<Location xyz="0;0.1;0" />	
@@ -29,7 +29,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 * **Normal:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The normal of the plane within which the circle is created.
 * **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the rectangle.
 
-### Class: `RandomRectangle`:
+### Class: `RandomRectangle`
 ```
 <LightSource Class="RandomRectangle" RandomSeed="1">
 		<Location xyz="0;0;0" />
@@ -45,7 +45,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 * **Height:** A {[[Vector|SCX-Struct Vector]]}. The Height vector of the rectangle.
 * **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the rectangle.
 
-### Class: `Spiral`:
+### Class: `Spiral`
 The Spiral light source might sound a bit strange, but think of it, an Archimedean spiral is one of the best way to equally non-randomly distribute point in a circle. When the number of loops (attribute `Loops`) is not supplied manually, a custom method is used to calculate a number of loops that should cause a distance in between the loops that makes the distance in between points on a single track on average equal to the distance of point on neighbouring tracks.
 ```
 <LightSource Class="Spiral" Loops="3" Diameter="1.5E-2">	
