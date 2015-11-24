@@ -14,5 +14,5 @@ An example for a Vector called `VectorName`, which should of course be the name 
 ```
 * **xyz:** A {[[String|SCX-Type String]]} containing the x, y and z vector elements ([[Float|SCX-Type Float]]'s) in that order, separated with semicolons (`;`).
 
-==See also==
-*[[SCX-Struct NonzeroVector]]
+### See also
+* [[SCX-Struct NonzeroVector]]
