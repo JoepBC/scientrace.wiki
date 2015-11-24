@@ -1,4 +1,4 @@
-Light sources are always created as a LightSource element with a given Class, which describes how the beams within the LightSource element are defined.
+Light sources are always created as a `LightSource` element with a given `Class`, which describes how the beams within the `LightSource` element are defined.
 
 ## Examples
 ### Generic attributes:
