@@ -1,3 +1,14 @@
+# Example
+```
+<TraceModifier DistributionPattern="RandomRing" 
+  SpatialDistribution="UniformAngles" AddSelf="no" 
+  RandomSeed="-1" ModifyCount="1">
+    <MaxAngle Degrees="0.5" />
+</TraceModifier>
+```
+
+# About
+
 TraceModifiers are THE CRUCIAL element that allows for managing the divergence of light sources. It can modify the direction of a ray, or simply duplicate it to an entire set of modified traces with modified orientations along a given distribution.
 
 `TraceModifiers` may even be combined, by simply adding two or even more `TraceModifier` elements to a `LightSource` element, although in most cases this is probably not very useful.
@@ -14,15 +25,6 @@ In many cases though, we do not want to base the modifications on projections on
 For the `DistributionPatterns` that contain the word `Ring`, the `SpatialDistribution` is irrelevant. For all others, particularly at larger angles, the given distributions differ.
 
 Images to better understand the different `DistributionPatterns` and `SpatialDistribution` will be added later. //TODO
-
-# Example
-```
-<TraceModifier DistributionPattern="RandomRing" 
-  SpatialDistribution="UniformAngles" AddSelf="no" 
-  RandomSeed="-1" ModifyCount="1">
-    <MaxAngle Degrees="0.5" />
-</TraceModifier>
-```
 
 A better explanation on TraceModifiers will be written soon, but for now all `DistributionPatterns` and `SpatialDistribution`s options can be retrieved from the source code comments below.
 
