@@ -1,0 +1,1 @@
+A [[NonzeroVector|SCX-Struct NonzeroVector]] is like an ordinary [[Vector|SCX-Struct Vector]], with the (only) condition that its length may not be 0.
