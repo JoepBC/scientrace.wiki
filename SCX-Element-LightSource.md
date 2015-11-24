@@ -24,7 +24,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 ```
 ##### Help on the parameters
 * **Diameter** or **Radius** (choose one)**:** A {[[Float|SCX-Type Float]]}. The spiral is constructed within a circle with this radius/diameter.
-* **RandomSeed:** An {[[Integer:SCX-Type Integer]]
+* **RandomSeed:** An {[[Integer|SCX-Type Integer]]} value to use the same 'random' values on repeating the simulations with this seed. 
 * **Location:** A {[[Vector|SCX-Struct Vector]]}. The corner of the rectangle.
 * **Normal:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The normal of the plane within which the circle is created.
 * **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the rectangle.
