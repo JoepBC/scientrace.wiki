@@ -7,8 +7,9 @@
 </TraceModifier>
 ```
 
+A better explanation on TraceModifiers will be written soon, but for now all `DistributionPatterns` and `SpatialDistribution`s options can be retrieved from the source code comments below.
 
-==Distribution Patterns==
+### Distribution Patterns
 (quick and dirty copy from source at 17:35, 20 July 2015 (CEST))
 ```
 /// <summary>
@@ -36,7 +37,7 @@ public enum DistributionPattern {
 	}
 ```
 
-==SpatialDistributions==
+### SpatialDistributions
 (quick and dirty copy from source at 17:35, 20 July 2015 (CEST))
 ```
 /// <summary>
