@@ -1,6 +1,6 @@
 `Angles` may be given in `Radians` or `Degrees`. Therefore a struct element has been introduced.
 
-Both examples below do exactly the same thing. Both the `Radians` and the `Degrees` attributes are {[[Float|SCX-Type Float]]}s. AngleName is just a placeholder for the actual variable name used by an [[SCX-Element|Scientrace-XML-Elements]].
+Both examples below do exactly the same thing. Both the `Radians` and the `Degrees` attributes are {[[Float|SCX-Type Float]]}. AngleName is just a placeholder for the actual variable name used by an [[SCX-Element|Scientrace-XML-Elements]].
 
 ### Example submitting degrees
 ```
