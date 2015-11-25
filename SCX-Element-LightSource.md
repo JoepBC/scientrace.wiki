@@ -4,9 +4,12 @@ Light sources are always created as a `LightSource` element with a given `Class`
 ### Generic attributes:
 ```
     <LightSource RayCount="100" MaxInteractions="40" MinIntensity="0.01" Distance="0.15">
-        <Spectrum Class="range" From="350" To="1800" ModuloMultiplier="313" />
+        <Spectrum Class="range" From="350" To="1800" ModuloMultiplier="313" /> 
+        <!-- TraceModifier instances here -->
     <LightSource />
 ```
+In order to create diverging beams, e.g. point-sources or to simulate e.g. the angular aperture of sunlight (see &theta;<sub>s</sub> in https://en.wikipedia.org/wiki/File:Acceptance_Angle-Angular_Aperture_Of_Sunlight.png ), use [[TraceModifier|SCX-Element TraceModifier]] elements.
+
 _**NOTE** the attributes above can be added any to the class definitions below. A light source always needs a class._
 ##### Help on the parameters
 * **RayCount:** An {[[Integer|SCX-Type Integer]]} value. The amount of rays that are emitted from the light source
