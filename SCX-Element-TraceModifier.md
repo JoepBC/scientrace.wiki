@@ -1,4 +1,4 @@
-# Example
+# Example RandomRing UniformAngles
 ```
 <TraceModifier DistributionPattern="RandomRing" 
   SpatialDistribution="UniformAngles" AddSelf="no" 
@@ -7,6 +7,11 @@
 </TraceModifier>
 ```
 
+# Example ProjectedSpiralGrid UniformProjections
+<TraceModifier DistributionPattern="ProjectedSpiralGrid" SpatialDistribution="UniformProjections" 
+  AddSelf="no" RandomSeed="-1" ModifyCount="16">
+  <MaxAngle Degrees="45" />
+</TraceModifier>
 # About
 
 TraceModifiers are THE CRUCIAL element that allows for managing the divergence of light sources. It can modify the direction of a ray, or simply duplicate it to an entire set of modified traces with modified orientations along a given distribution.
