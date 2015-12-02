@@ -3,9 +3,9 @@ I'll extend this page later, but for now, the easiest way to get started using S
 # Other distro's: Compiling from source
 If you run another OS or distro, you might need to compile the C# code yourself. Scientrace was developed using `Mono 4.0.4` with framework `Mono/.NET 4.5`. It is very likely though that older versions might also work, but in case of trouble, try that one. A simple "`make`" in the "`source`" dir (https://github.com/JoepBC/scientrace/tree/master/source) should work. So e.g. using Linux/Unix, the following should work:
 ```
-git clone https://github.com/JoepBC/scientrace/
-cd scientrace/source/
-make
+~ $ git clone https://github.com/JoepBC/scientrace/
+~ $ cd scientrace/source/
+~ $ make
 ```
 
 # Debian based distro's: Downloading and installing
