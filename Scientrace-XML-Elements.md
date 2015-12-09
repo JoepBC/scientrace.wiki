@@ -19,7 +19,7 @@ _All documented elements have been displayed in their logical position within th
 >> `  </Output>`  
 
 >> `<`[[ObjectEnvironment|SCX-Element ObjectEnvironment]]`>`
->>> `<`[[Camera Settings|SCX Camera Settings]]` />`  
+>>> [[Camera Settings|SCX Camera Settings]]  
 
 >>> `<`[[LightSource|SCX-Element LightSource]]` />`  
 
