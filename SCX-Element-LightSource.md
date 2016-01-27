@@ -49,7 +49,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 * **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the rectangle.
 
 ### Class: `Spiral`
-The Spiral light source might sound a bit strange, but think of it, an Archimedean spiral is one of the best way to equally non-randomly distribute point in a circle. When the number of loops (attribute `Loops`) is not supplied manually, a custom method is used to calculate a number of loops that should cause a distance in between the loops that makes the distance in between points on a single track on average equal to the distance of point on neighbouring tracks.
+The Spiral light source might sound a bit strange, but think of it, an Archimedean spiral is one of the best way to equally non-randomly distribute points in a circle. When the number of loops (attribute `Loops`) is not supplied manually, a custom method is used to calculate a number of loops that should cause a distance in between the loops that makes the distance in between points on a single track on average equal to the distance of point on neighbouring tracks (loops).
 ```
 <LightSource Class="Spiral" Loops="3" Diameter="1.5E-2">	
 		<Location xyz="0;0;0" />
@@ -63,3 +63,29 @@ The Spiral light source might sound a bit strange, but think of it, an Archimede
 * **SpiralAxis:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The normal to the plane in which the spiral is created.
 * **Location:** A {[[Vector|SCX-Struct Vector]]}. The center of the spiral.
 * **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction of the beams leaving the spiral. This is not necessarily equal to the SpiralAxis.
+
+
+### Class: `CustomTraces`
+Simply define a set of traces to emit. One Trace element for a single ray of light.
+
+```
+<LightSource Class="CustomTraces" MaxInteractions="40" MinIntensity="0.001" Tag="custom_lightsource">
+<Trace m="5E-07" Intensity="1" Tag="#942070197">
+    <Location x="8.0741618641531865" y="201.42209223770635" z="49.001270189221941" />
+    <Direction x="0.5" y="0" z="-0.86602540378443871" />
+  </Trace>
+  <Trace m="5E-07" Intensity="1" Tag="#154176603">
+    <Location x="-0.52225883678637786" y="203.12687922181883" z="49.001270189221941" />
+    <Direction x="0.5" y="0" z="-0.86602540378443871" />
+  </Trace>
+  <Trace nm="500" Intensity="1" Tag="#739212823">
+    <Location x="22.334651224703837" y="204.64186914015647" z="49.001270189221941" />
+    <Direction x="0.5" y="0" z="-0.86602540378443871" />
+  </Trace>
+</LightSource>
+```
+##### Help on the parameters of the Trace elements
+* **Location:** A {[[Vector|SCX-Struct Vector]]}. The start of the trace.
+* **Direction:** A {[[NonzeroVector|SCX-Struct NonzeroVector]]}. The direction the trace propagates from its starting location.
+* **Intensity:**: A {[[Float|SCX-Type Float]]}. The intensity of the trace. By specifying different intensity's for different traces, their relative contribution to the entire light source can be varied.
+* **nm** or **m** (choose one)**:** A {[[Float|SCX-Type Float]]}. The wavelength of the trace given in resp. nanometers or meters. Exponential notations are permitted, e.g. 600E-9 equals 600*10^-9. The statements `m="600E-9"` and `nm="600"` are interchangeable and result in the same thing.
