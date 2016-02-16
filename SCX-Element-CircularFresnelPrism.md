@@ -42,3 +42,9 @@ Note that ovale prisms are also possible when the lengths
 </ObjectEnvironment>
 </ScientraceConfig>
 ```
+
+#### Top view 3D still (as defined by the CameraViewpoint)
+![Image of the Circular Fresnel prism from the top](https://raw.githubusercontent.com/JoepBC/scientrace/gh-pages/images/c_circular_fresnel_top.png)
+
+#### Side view 3D still (the original viewpoint was rotated)
+![Image of the Circular Fresnel prism from the side](https://raw.githubusercontent.com/JoepBC/scientrace/gh-pages/images/c_circular_fresnel_side.png)
