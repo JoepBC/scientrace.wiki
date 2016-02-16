@@ -1,13 +1,44 @@
 
 ```
-<CircularFresnelPrism Material="pmma" TeethCount="40">
+<CircularFresnelPrism Material="pmma" TeethCount="16">
 
 <LongSideAngle Degrees="30" />
-<ShortSideAngle Degrees="90" />
+<ShortSideAngle Degrees="89" />
 
-<Location xyz="0;0;10" />
-<SurfaceVector1 xyz="0;1;0" />
-<SurfaceVector2 xyz="1;0;0" />
+<Location xyz="0;0;0.10" />
+<SurfaceVector1 xyz="0;1.2;0" />
+<SurfaceVector2 xyz="1.2;0;0" />
 
 </CircularFresnelPrism>
+```
+
+
+### Example in full setup
+
+The following code will produce the prisms as shown in the image:
+```
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Author: Joep Bos-Coenraad, jbos@scientrace.org -->
+<ScientraceConfig ConfigID="@CONFIGKEY@" ConfigDescription="@CONFIG_DESCRIPTION@">
+
+<!-- Place your objects here -->
+<ObjectEnvironment Environment="air" Radius="1.5" DrawAxes="yes" MinIntensity="0.001" Tag="">
+
+<!-- Change the 3D viewpoint here -->
+<CameraViewpoint x="0" y="0" z="5" />
+
+<!-- The Fresnel prism as described above. 
+Note that ovale prisms are also possible when the lengths
+ of SurfaceVector1 and SurfaceVector2 are different. -->
+<CircularFresnelPrism Material="pmma" TeethCount="16">
+	<LongSideAngle Degrees="30" />
+	<ShortSideAngle Degrees="89" />
+	<Location xyz="0;0;0.10" />
+	<SurfaceVector1 xyz="0;1.2;0" />
+	<SurfaceVector2 xyz="1.2;0;0" />
+</CircularFresnelPrism>
+
+
+</ObjectEnvironment>
+</ScientraceConfig>
 ```
