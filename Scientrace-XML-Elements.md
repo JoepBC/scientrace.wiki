@@ -5,7 +5,7 @@ _All documented elements have been displayed in their logical position within th
 > `<`[[ScientraceConfig|SCX-Element ScientraceConfig]]`>`  
 >> `<`[[PreProcess|SCX-Element PreProcess]]`>`  
 >>> `<`[[Import|SCX-Element Import]]` />`  
->>> `<`[[Replace|SCX-Element Replace]]` />`  
+>>> `<`[[Replace|SCX-Element-PreProcess#replace]]` />`  
 
 >> `</`PreProcess`>`  
 >> `<`[[Output|SCX-Element Output]]`>`
