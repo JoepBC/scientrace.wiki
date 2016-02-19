@@ -1,4 +1,4 @@
-The PreProcess part defines variables used by Scientrace XML. A variable with name X can be inserted anywhere (as long as the created XML remains valid) by @X@. Note that for improved readability variables are written in FULL CAPS, although alterations (case sensitive) are technically possible.
+The PreProcess part defines variables used by Scientrace XML. A variable with name X can be inserted anywhere (as long as the created XML remains valid) by `@X@`. Note that for improved readability variables are written in FULL CAPS, although alterations (case sensitive) are technically possible.
 
 # Example
 ```
@@ -38,8 +38,9 @@ The PreProcess part defines variables used by Scientrace XML. A variable with na
 
 </PreProcess>
 ```
-
+## Replace
 * `Replace`: A {[[SCX-Type KeyValue]]} pair. Has a `Key` and a `Value` attribute, defining `Value` to the variable named after the value of `Key` enclosed by `@` signs. This may happen recursively: the new value may also include variables.
 
+## Import
 * `Import`: 
 The variable is replaced by the contents of a file or a `Value` element. In case of a file (by defining the filename in the `File` attribute), the path may be relative to the working path, or an absolute value to the file. For portability purposes it is strongly advised to use relative paths as much as possible, and separate folders with a forward-slash instead of a backslash. The `Import` values can be modified by `local variables`, even `for loops`. In case of a `for loop`, the results for all values will be put after each other within the same variable (defined by the `Key` attribute of the `Import` element). Again, variables can be used by inserting `@Key` in the XML source. E.g., the `Import` value in the example above can be inserted by using `@TILES@`.
