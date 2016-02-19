@@ -6,7 +6,7 @@ Light sources are always created as a `LightSource` element with a given `Class`
     <LightSource RayCount="100" MaxInteractions="40" MinIntensity="0.01" Distance="0.15">
         <Spectrum Class="range" From="350" To="1800" ModuloMultiplier="313" /> 
         <!-- TraceModifier instances here -->
-    <LightSource />
+    </ LightSource>
 ```
 In order to create diverging beams, e.g. point-sources or to simulate e.g. the angular aperture of sunlight (see &theta;<sub>s</sub> in https://en.wikipedia.org/wiki/File:Acceptance_Angle-Angular_Aperture_Of_Sunlight.png ), use [[TraceModifier|SCX-Element TraceModifier]] elements.
 
