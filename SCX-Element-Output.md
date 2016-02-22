@@ -6,7 +6,7 @@ Below are the values for the different output elements and their default values.
     <YieldData Filename="data_@BATCH_ID@_%o" 
         HTMLWriteMode="append" ExportHTML="true" 
         ExportCSV="true" CVSWriteMode="append" />
-    <Histogram Export="yes" Filename="histogram_@BATCH_ID@_%o.csv" Resolution="1.0" />
+    <Histogram Export="yes" Filename="histogram_@BATCH_ID@_%o.csv" Resolution="1.0" FromAngle="0" ToAngle="180" />
     <SVG Filename="pdp_%o_@READABLE_CONFIGKEY@.svg" Export="yes" Grid="true" 
         SpotSizeFraction="0.05" Legends="true" PhotonCloud="false" 
         ExportAngles="true" ExportWavelengths="true" />
@@ -23,6 +23,7 @@ Below are the values for the different output elements and their default values.
 * **Display[Type]:** Will display the data of [Type] on the screen when running `Scientrace-XML`.
 * **[Type]WriteMode:** An {[[Enum|SCX-Type Enum]]} that can be "append" or "write", which will resp. append or overwrite any existing file with data.
 * **Resolution:** A {[[Float|SCX-Type Float]]} that defines the `bin size` of the angle `Histogram`. If, for example, a `bin size` of `1.5` is defined, a Histogram with `90/1.5 = 60` bins is created in which all incoming angles are collected.
+* **FromAngle / ToAngle:** {[[Float|SCX-Type Float]]} values that define the range of angles to include in the Histogram. The "full range" is 0 to 180. Values > 90 are entering the surface from the back. All values are "floored", e.g. all values between `0` and `0.99` are added to bin `0` and so on.
 * **Grid:** A {[[Boolean|SCX-Type Boolean]]}, whether or not to draw a grid on the surface that is exported in the SVG.
 * **SpotSizeFraction:** A {[[Float|SCX-Type Float]]} that defines the size of the spots with intensity 1 (other intensities are scaled relative to this).
 * **Legends:** A {[[Boolean|SCX-Type Boolean]]}, whether or not to export separate legend files with the SVG file(s).
