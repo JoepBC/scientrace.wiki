@@ -6,7 +6,8 @@ Below are the values for the different output elements and their default values.
     <YieldData Filename="data_@BATCH_ID@_%o" 
         HTMLWriteMode="append" ExportHTML="true" 
         ExportCSV="true" CVSWriteMode="append" />
-    <Histogram Export="yes" Filename="histogram_@BATCH_ID@_%o.csv" Resolution="1.0" FromAngle="0" ToAngle="180" />
+    <Histogram Export="yes" Filename="histogram_@BATCH_ID@_%o.csv" 
+        Resolution="1.0" FromAngle="0" ToAngle="180" />
     <SVG Filename="pdp_%o_@READABLE_CONFIGKEY@.svg" Export="yes" Grid="true" 
         SpotSizeFraction="0.05" Legends="true" PhotonCloud="false" 
         ExportAngles="true" ExportWavelengths="true" />
