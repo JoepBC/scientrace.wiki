@@ -1,4 +1,4 @@
-A [[Spectrum]] usually has a large number of "Wavelength" elements/entries. The ModuloMultiplier tells the XML interpreter in what order to read them. The way this happens is quite simple, each `N`th entry read, is number `N*ModuloMultiplier % ListLength` from the list.
+A [[Spectrum|SCX-Element-Spectrum]] usually has a large number of "Wavelength" elements/entries. The ModuloMultiplier tells the XML interpreter in what order to read them. The way this happens is quite simple, each `N`th entry read, is number `N*ModuloMultiplier % ListLength` from the list.
 
 ## Example
 If the theory is complex, let's have an example:
