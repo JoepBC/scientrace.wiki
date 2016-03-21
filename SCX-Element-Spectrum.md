@@ -1,7 +1,7 @@
 ## General
 ```<Spectrum ModuloMultiplier="313" Tag="a_name_for_this_spectrum" />```
 ##### Help on the parameters
-* **ModuloMultiplier:** This {[[Integer|SCX-Type Integer]]} value describes the way the entries in the spectrum are "loaded". For some LightSource instances, this can be relevant. For example, the Spiral class in the LightSource will add the entries starting at the center, and moving all the way to the edge along the spiral. If all entries in the spectrum would be taken one by one, in the normal order, this may produce rainbows 
+* **ModuloMultiplier:** This {[[Integer|SCX-Type Integer]]} value describes the way the entries in the spectrum are "loaded". For some LightSource instances, this can be relevant. For example, the Spiral class in the LightSource will add the entries starting at the center, and moving all the way to the edge along the spiral. If all entries in the spectrum would be taken one by one, in the normal order, this may produce rainbows. In addition, if the number of traces in a simulation is not orders of magnitude larger than the amount of entries in a spectrum, the set of used spectrum elements can produce misleading results. See the [[Help on the ModuloMultiplier]] page for more details.
 
 ### Class: static
 Contains only a single wavelength. Please note that the length should be given in meters, so 500 nanometers should be written as 500E-9 (or 0.0000005, which is not so readable...)
