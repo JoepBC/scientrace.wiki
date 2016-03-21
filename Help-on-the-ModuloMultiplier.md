@@ -15,7 +15,7 @@ If the theory is complex, let's have an example:
 </Spectrum>
 ```
 
-If, Say, we perform a simulation with 12 traces and this spectrum has the `ModuloMultiplier="1"` as attribute, the following traces will be used in the simulation:
+Since this spectrum has 8 entries, we say that `ListLength = 8`. If, Say, we perform a simulation with 12 traces and this spectrum has the `ModuloMultiplier="1"` as attribute, the following traces will be used in the simulation:
 ```
 <Wavelength nm="100" intensity="10" />
 <Wavelength nm="200" intensity="9" />
