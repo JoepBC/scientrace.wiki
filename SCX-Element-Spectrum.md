@@ -33,4 +33,4 @@ This class allows the user to input all desired wavelengths and their resp. inte
 * **XMLData:** Instead of the inline example above, a spectrum can be defined in a separate file. This file should have a `<Spectrum>` top-element, with wavelength entries as described above.
 
 ## Create Spectrum XML using the Vim editor
-Nobody likes to write hundreds of lines of XML. Let's let the computer do the work for us. This can be done by [Using Vim to converting a CSV file to Scientrace XML].
+Nobody likes to write hundreds of lines of XML. Let's let the computer do the work for us. This can be done by [[Using Vim to converting a CSV file to Scientrace XML]].
