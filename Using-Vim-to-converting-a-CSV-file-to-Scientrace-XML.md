@@ -39,3 +39,13 @@ Enclose the result in:
 Alter `Tag`, `TotalIntensity` and `ModuloMultiplier` as desired and your spectrum file is ready.
 
 [[Help on the ModuloMultiplier]]
+
+### Removing empty csv lines
+In some cases you might start with a csv file with some empty entries, sometimes divided with the comma, tab or semicolon cell separator. To clean up your file efficiently use this command in `Vim`:
+```
+:%s/^;\n//g
+```
+Where the `;` is to be replaced with a `,` in case of a comma separator or `\t` for tab separators. Empty lines without anything are (obviously) removed using:
+```
+:%s/^\n//g
+```
