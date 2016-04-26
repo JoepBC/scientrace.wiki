@@ -24,7 +24,10 @@ The Rectangle is a 2D (flat, it has no volume) surface which can be used for mir
 ```
 	<Rectangle Material="black" Tag="solar cell" Register="true">
 		<Location xyz="0;0;0" />
-		<Height xyz="0;0;1" />
 		<Width xyz="1;0;0" />
+		<Height xyz="0;0;1" />
 	</Rectangle>
 ```
+Note that the Height/Width method does not specify a normal direction, which is relevant for 2D exports as the photon distribution plot (PDP, an SVG file) and the Histogram angles. The _front_ normal is defined by the _right hand rule_ when turning the `Width` vector to the `Height` vector.
+
+Using the right hand rule is as follows: turn the fingers of your right hand in the direction of this rotation from `Width` to `Height`, the orientation of your stretched thumb will point along the direction of the surface normal.
