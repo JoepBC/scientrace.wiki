@@ -1,9 +1,9 @@
 Light sources are always created as a `LightSource` element with a given `Class`, which describes how the beams within the `LightSource` element are defined.
 
 ## Examples
-### Generic attributes:
+### General attributes:
 ```
-    <LightSource RayCount="100" MaxInteractions="40" MinIntensity="0.01" Distance="0.15">
+    <LightSource RayCount="100" MaxInteractions="40" MinIntensity="0.01" Distance="0.15" Intensity="1">
         <Spectrum Class="range" From="350" To="1800" ModuloMultiplier="313" /> 
         <!-- TraceModifier instances here -->
     </ LightSource>
@@ -16,6 +16,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 * **MaxInteractions:** An {[[Integer|SCX-Type Integer]]} value. Stop simulating this ray after this amount of interactions at surfaces. The lower this number, the faster the simulation, but the less accurate the outcome.
 * **MinIntensity:** A {[[Float|SCX-Type Float]]} fraction (`0 <= x <= 1`). This is another method to increase simulation speeds. In relation to the original 
 * **Spectrum:** A [[Spectrum|SCX Element Spectrum]] element (find more details on this on the Spectrum page).
+* **Intensity:** A {[[Float|SCX-Type Float]]} value that defines the total intensity of traces emitted by the lightsource. When absent, the intensity wil vary with the number of traces, and as a function of the used spectrum. When the Intensity attribute is set, the sum of all traces will always have this intensity.
 
 ### Class: `RandomCircle`
 ```
