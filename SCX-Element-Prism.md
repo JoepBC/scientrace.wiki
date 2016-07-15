@@ -7,3 +7,6 @@
 <Material Class="NFormula" Formula="1.5+(nm*0.01)" />
 </Prism>
 ```
+
+A (triangular) Prism at {Location}, with outer dimensions of vectors {Width}, {Height} and {Length} and material 
+[[Material | SCX Element Material]].
