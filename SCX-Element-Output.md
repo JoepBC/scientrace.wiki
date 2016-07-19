@@ -15,7 +15,8 @@ Below are the values for the different output elements and their default values.
         DisplayCustomTraces="false" DisplayPreProcessed="false" />
     <Histogram Export="yes" Filename="histogram_@BATCH_ID@_%o.csv" 
         Resolution="1.0" FromAngle="0" ToAngle="180" />
-    <Hist2 Export="yes" Resolution="0.25" FromAngle="0" ToAngle="15" Filename="hist2d_filename" Tag="hires">
+    <Hist2 Export="yes" Resolution="0.25" FromAngle="0" 
+        ToAngle="15" Filename="hist2d_filename" Tag="hires">
         <Ref xyz="1;1;0" /></Hist2>
 </Output>
 ```
