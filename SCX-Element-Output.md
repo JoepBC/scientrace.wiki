@@ -17,7 +17,7 @@ Below are the values for the different output elements and their default values.
         Resolution="1.0" FromAngle="0" ToAngle="180" />
     <Hist2 Export="yes" Resolution="0.25" FromAngle="0" 
         ToAngle="15" Filename="hist2d_filename" Tag="hires">
-        <Ref xyz="1;1;0" /></Hist2>
+        <Ref xyz="1;0;0" /></Hist2>
 </Output>
 ```
 
@@ -32,7 +32,7 @@ Below are the values for the different output elements and their default values.
 * **PhotonCloud:** A {[[Boolean|SCX-Type Boolean]]}, whether or not to make the spots semi-transparent, which may produce a "foggy like" image. The inner 25% (in terms of radius) of the spots will still be exported "solid". This helps the interpretation and reading the tooltips on the SVG with the right spot.
 * **Resolution:** A {[[Float|SCX-Type Float]]} that defines the `bin size` of the angle `Histogram`. If, for example, a `bin size` of `1.5` is defined, a Histogram with `90/1.5 = 60` bins is created in which all incoming angles are collected.
 * **FromAngle / ToAngle:** {[[Float|SCX-Type Float]]} values that define the range of angles to include in the Histogram. The "full range" is 0 to 180. Values > 90 are entering the surface from the back. All values are "floored", e.g. all values between `0` and `0.99` are added to bin `0` and so on.
-* **Ref:** A {[[Vector|SCX-Element Vector]]} defining a reference vector to base the decomposition-angles. The Hist2D element will calculate decomposed incident angles for two orthogonal planes. These planes are both orthogonal to the element's surface. One of these planes will also be orthogonal to this reference vector.
+* **Ref:** A {[[Vector|SCX-Element Vector]]} defining a reference vector to base the decomposition-angles. The Hist2D element will calculate decomposed incident angles for two orthogonal planes. These planes are both orthogonal to the element's surface. One of these planes will also be orthogonal to this reference vector. The default value for the reference vector is [1;0;0].
 
 ##### Table with all [Type]'s mentioned above
 | Type Name | Description |
