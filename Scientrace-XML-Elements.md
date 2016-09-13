@@ -8,16 +8,15 @@ _All documented elements have been displayed in their logical position within th
 >>> `<`[[Replace|SCX-Element-PreProcess#replace]]` />`  
 
 >> `</`PreProcess`>`  
->> `<`[[Output|SCX-Element Output]]`>`
->>> `<`[[Histogram|SCX-Element Histogram]]` />`  
->>> `<`[[PhotonDump|SCX-Element PhotonDump]]` />`  
+>> `<`[[Output|SCX-Element Output]]` />`
+<!-- >>> `<`[[Histogram|SCX-Element Histogram]]` />`  
+<> >>> `<`[[PhotonDump|SCX-Element PhotonDump]]` />`  
 >>> `<`[[SVG|SCX-Element SVG]]` />`  
 >>> `<`[[X3D|SCX-Element X3D]]` />`  
 >>> `<`[[XML|SCX-Element XML]]` />`  
 >>> `<`[[YieldData|SCX-Element YieldData]]` />`  
-
 >> `  </Output>`  
-
+-->
 >> `<`[[ObjectEnvironment|SCX-Element ObjectEnvironment]]`>`  
 
 >>> `<`[[Camera Settings]]` />`  
