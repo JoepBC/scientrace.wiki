@@ -25,6 +25,7 @@ _All documented elements have been displayed in their logical position within th
 
 >>> `<`[[BorderedVolume|SCX-Element BorderedVolume]]` />`  
 >>> `<`[[Prism|SCX-Element Prism]]` />`  
+>>> `<`[[RectangularPrism|SCX-Element RectangularPrism]]` />`  
 >>> `<`[[CircularFresnelPrism|SCX-Element CircularFresnelPrism]]` />`  
 >>> `<`[[DoubleConvexLens|SCX-Element DoubleConvexLens]]` />`  
 >>> `<`[[FresnelLens|SCX-Element FresnelLens]]` />`  
