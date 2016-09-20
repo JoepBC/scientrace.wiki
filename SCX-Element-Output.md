@@ -2,7 +2,9 @@
 Below are the values for the different output elements and their default values.
 ```
 <Output Path="out">
-    <X3D Filename="3dview_%o_@READABLE_CONFIGKEY@.x3d" Export="true" />
+    <X3D Filename="3dview_%o_@READABLE_CONFIGKEY@.x3d" Export="true" DrawAxes="no">
+ 		<CameraFrom xyz="-7;0;0.4" />
+    </X3D>
     <YieldData Filename="data_@BATCH_ID@_%o" 
         HTMLWriteMode="append" ExportHTML="true" 
         ExportCSV="true" CVSWriteMode="append" />
@@ -23,6 +25,8 @@ Below are the values for the different output elements and their default values.
 
 ##### Help on the parameters
 * **Filename:** A {[[String|SCX-Type String]]} with the path to where the file should be written. The occurrence of `%o` will be overwritten with information (usually the `Tag` attribute, sometimes extended with some other information) on the Object the export works at. The `X3D` export works on the `ObjectEnvironment`, and will therefore replace `%o` with the tag (if any) of the `ObjectEnvironment`.
+* **DrawAxes:** A {[[Boolean|SCX-Type Boolean]]} that defines whether the `x`,`y` and `z` axes are drawn/marked in the X3D output.
+* **CameraFrom:** an example of available [[Camera Settings]] that define how the exported 3D environment is viewed.
 * **Export[Type]:** A {[[Boolean|SCX-Type Boolean]]}, describing whether or not to perform the specific export.
 * **Display[Type]:** Will display the data of [Type] on the screen when running `Scientrace-XML`.
 * **[Type]WriteMode:** An {[[Enum|SCX-Type Enum]]} that can be "append" or "write", which will resp. append or overwrite any existing file with data.
