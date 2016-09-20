@@ -18,7 +18,7 @@
 ##### Help on the parameters
 _For help on the `DistributionPattern` and `SpatialDistribution` see below this section._
 * **RandomSeed:** An {[[Integer|SCX-Type Integer]]} value. Set to "-1" to have unseeded random. Any other value should reproduce the same random values upon reperforming the simulation. 
-* **ModifyCount:** An {[[Integer|SCX-Type Integer]]} value. When added to a [[LightSource]] a single ray can be transformed into many new. The `ModifyCount` parameter defined the amount of rays.
+* **ModifyCount:** An {[[Integer|SCX-Type Integer]]} value. When added to a [[LightSource|SCX Element LightSource]] a single ray can be transformed into many new. The `ModifyCount` parameter defined the amount of rays.
 * **AddSelf:** A {[[Boolean|SCX-Type Boolean]]} value that tells whether the original beam should be included in the set of created rays for a LightSource (see also `ModifyCount`). 
 * **Random:** A {[[Boolean|SCX-Type Boolean]]} value. Some Modifiers are periodic (e.g. `ProjectedSpiralGrid`, `SquareGrid` and `PeriodicRing`) and can be parsed as such when the `Random` attribute is set "false".
 * **MaxAngle:** An [[Angle|SCX Element Angle]] element that defines the (maximum) angle to which the trace is modified.
