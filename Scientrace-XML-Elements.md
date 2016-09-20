@@ -17,7 +17,7 @@ _All documented elements have been displayed in their logical position within th
 >>> `<`[[YieldData|SCX-Element YieldData]]` />`  
 >> `  </Output>`  
 -->
->> `<`[[ObjectEnvironment|SCX-Element ObjectEnvironment]]`>`   
+>> `<`ObjectEnvironment`>`   
 
 >>> `<`[[LightSource|SCX-Element LightSource]]` />`  
 
