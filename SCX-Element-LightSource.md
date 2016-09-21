@@ -20,7 +20,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 
 ### Class: `RandomCircle`
 ```
-	<LightSource Class="RandomCircle" Radius="10" RandomSeed="1">
+	<LightSource Class="RandomCircle" Radius="10" RandomSeed="1" RayCount="100">
 		<Location xyz="0;0.1;0" />	
 		<Normal xyz="0;-1;0" />
 		<Direction xyz="0;-1;0" />
@@ -35,7 +35,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 
 ### Class: `RandomRectangle`
 ```
-<LightSource Class="RandomRectangle" RandomSeed="1">
+<LightSource Class="RandomRectangle" RandomSeed="1"  RayCount="100">
 		<Location xyz="0;0;0" />
 		<Width xyz="1;0;0" />
 		<Height xyz="0;1;0" />
@@ -52,7 +52,7 @@ _**NOTE** the attributes above can be added any to the class definitions below. 
 ### Class: `Spiral`
 The Spiral light source might sound a bit strange, but think of it, an Archimedean spiral is one of the best way to equally non-randomly distribute points in a circle. When the number of loops (attribute `Loops`) is not supplied manually, a custom method is used to calculate a number of loops that should cause a distance in between the loops that makes the distance in between points on a single track on average equal to the distance of point on neighbouring tracks (loops).
 ```
-<LightSource Class="Spiral" Loops="3" Diameter="1.5E-2">	
+<LightSource Class="Spiral" Loops="3" Diameter="1.5E-2" RayCount="100">	
 		<Location xyz="0;0;0" />
 		<SpiralAxis xyz="0;0;-1" />
 		<Direction x="0" y="0" z="-1" />
@@ -70,7 +70,7 @@ The Spiral light source might sound a bit strange, but think of it, an Archimede
 Simply define a set of traces to emit. One Trace element for a single ray of light.
 
 ```
-<LightSource Class="CustomTraces" MaxInteractions="40" MinIntensity="0.001" Tag="custom_lightsource">
+<LightSource Class="CustomTraces" MaxInteractions="40" MinIntensity="0.001" Tag="custom_lightsource" RayCount="10">
 <Trace m="5E-07" Intensity="1" Tag="#942070197">
     <Location x="8.0741618641531865" y="201.42209223770635" z="49.001270189221941" />
     <Direction x="0.5" y="0" z="-0.86602540378443871" />
