@@ -31,7 +31,7 @@ _All documented elements have been displayed in their logical position within th
 >>> `<`[[ParabolicMirror|SCX-Element ParabolicMirror]]` />`  
 >>> `<`[[Rectangle|SCX-Element Rectangle]]` />`  
 >>> `<`[[Sphere|SCX-Element Sphere]]` />`  
-
+>>> `<`[[TruncatedPyramid|SCX-Element TruncatedPyramid]]` />`
 >> `</ObjectEnvironment>`
 
 > `</ScientraceConfig>`  
