@@ -23,3 +23,7 @@
 
 </ObjectEnvironment> </ScientraceConfig>
 ```
+
+Which results into the image below:
+
+![](https://github.com/JoepBC/scientrace/blob/master/example_simulations/misc/double_convexlens/mickey_mouse_from_lenses.png)
