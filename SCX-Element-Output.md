@@ -13,7 +13,7 @@ Below are the values for the different output elements and their default values.
         ExportAngles="true" ExportWavelengths="true" />
     <PhotonDump Filename="dump_%o_@READABLE_CONFIGKEY@.csv" Export="no" />
     <XML Filename="xml_%o_@READABLE_CONFIGKEY@.scx" 
-        ExportCustomTraces="true" ExportPreProcessed="true" 
+        ExportCustomTraces="false" ExportPreProcessed="false" 
         DisplayCustomTraces="false" DisplayPreProcessed="false" />
     <Histogram Export="yes" Filename="histogram_@BATCH_ID@_%o.csv" 
         Resolution="1.0" FromAngle="0" ToAngle="180" />
