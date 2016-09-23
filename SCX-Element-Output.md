@@ -2,7 +2,9 @@
 Below are the values for the different output elements and their default values.
 ```
 <Output Path="out">
-    <X3D Filename="3dview_%o_@READABLE_CONFIGKEY@.x3d" Export="true" DrawAxes="no">
+    <X3D Filename="3dview_%o_@READABLE_CONFIGKEY@.x3d" Export="true" DrawAxes="no"
+                LineWidth="0" DrawArrows="no">
+                <!-- DrawArrows is only relevant when LineWidth > 0 -->
  		<CameraFrom xyz="-7;0;0.4" />
     </X3D>
     <YieldData Filename="data_@BATCH_ID@_%o" 
@@ -27,6 +29,8 @@ Below are the values for the different output elements and their default values.
 * **Filename:** A {[[String|SCX-Type String]]} with the path to where the file should be written. The occurrence of `%o` will be overwritten with information (usually the `Tag` attribute, sometimes extended with some other information) on the Object the export works at. The `X3D` export works on the `ObjectEnvironment`, and will therefore replace `%o` with the tag (if any) of the `ObjectEnvironment`.
 * **DrawAxes:** A {[[Boolean|SCX-Type Boolean]]} that defines whether the `x`,`y` and `z` axes are drawn/marked in the X3D output.
 * **CameraFrom:** an example of available [[Camera Settings]] that define how the exported 3D environment is viewed.
+* **LineWidth:** A {[[Float|SCX-Type Float]]}  to change trace-line width and draw cylinders for bolder lines in the X3D export (normal line, with LineWidth="0", uses a different X3D element for export, has a single pixel width regardless the zoom level).
+* **DrawArrows:** A {[[Boolean|SCX-Type Boolean]]}, set "yes" for LineWidth>0 to draw small cones at the center of each line.
 * **Export[Type]:** A {[[Boolean|SCX-Type Boolean]]}, describing whether or not to perform the specific export.
 * **Display[Type]:** Will display the data of [Type] on the screen when running `Scientrace-XML`.
 * **[Type]WriteMode:** An {[[Enum|SCX-Type Enum]]} that can be "append" or "write", which will resp. append or overwrite any existing file with data.
