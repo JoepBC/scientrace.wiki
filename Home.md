@@ -10,7 +10,7 @@ _**the programmable scientific 3d ray tracer**_
 * [[Scientrace XML Elements Overview|Scientrace XML Elements]]
 * [[Examples|Examples_Scientrace-XML]]
 
-## Scientrace BatchExploder
+## Scientrace Batch Creator
 * [[About|About Scientrace-BatchExploder]]
 * [[Examples|Examples_Scientrace-BatchExploder]]
 
